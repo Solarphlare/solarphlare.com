@@ -18,11 +18,11 @@ if (new URLSearchParams(window.location.search).get("skipani") === "true") {
 }
 
 $("#github-button").addEventListener("click", () => {
-    window.open("https://github.com/CominAtYou", "_blank", "noreferrer");
+    window.open("https://github.com/Solarphlare", "_blank", "noreferrer");
 });
 
 $("#twitter-button").addEventListener("click", () => {
-    window.open("https://twitter.com/iiCominAtYou", "_blank", "noreferrer");
+    window.open("https://twitter.com/Solarphlares", "_blank", "noreferrer");
 });
 
 
@@ -50,7 +50,7 @@ document.addEventListener("DOMContentLoaded", async () => {
         },
     }).finished;
 
-    const res = await fetch("https://api.cominatyou.com/users/me", { credentials: "include" });
+    const res = await fetch("https://api.solarphlare.com/users/me", { credentials: "include" });
 
     if (res.status === 200) {
         const data = await res.json();
@@ -104,11 +104,11 @@ $("#interface").addEventListener("click", async () => {
 });
 
 $("#manage-account-button").addEventListener("click", () => {
-    window.location.href = "https://auth.cominatyou.com";
+    window.location.href = "https://auth.solarphlare.com";
 });
 
 $("#sign-out-button").addEventListener("click", () => {
-    window.location.href = "https://auth.cominatyou.com/logout?nsr=false";
+    window.location.href = "https://auth.solarphlare.com/logout?nsr=false";
 });
 
 /** @param {boolean} matches */
